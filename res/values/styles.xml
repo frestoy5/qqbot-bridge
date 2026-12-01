@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      设置页只用平台控件，但主题必须换成 Android 12+ 的 DeviceDefault，
+      否则开关、输入框会退回 Android 4 时代的 Material（直角、蓝线）。
+      android:Theme.Material 在 API 21+ 存在，minSdk 29 都能用；
+      windowActionModeOverlay 让选择菜单浮在内容上，不自带标题栏。
+    -->
+    <style name="AppTheme" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:colorAccent">#0B57D0</item>
+        <item name="android:windowBackground">#FFF5F7FB</item>
+    </style>
+</resources>

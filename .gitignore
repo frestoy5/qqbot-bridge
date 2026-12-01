@@ -1,0 +1,14 @@
+# 构建产物
+out/
+build/
+*.apk
+*.idsig
+*.dex
+
+# IDE
+.idea/
+*.iml
+.gradle/
+
+# 临时文件
+*.log
